@@ -30,3 +30,4 @@ Bij dit voorbeeld is een interactie mogelijk waardoor ‘ingezoomd’ kan worden
 
 Bijlage
 Guy Abel onderzoek: http://bl.ocks.org/NPashaP/9796212
+![Afbeelding bijlage](https://raw.githubusercontent.com/Zuurve01/Eindproject_data/master/voorbeeld.png?token=AJBbUYsc6OcOoWo2uL2w-0NdFR_4ZGmZks5UtSQHwA%3D%3D)
