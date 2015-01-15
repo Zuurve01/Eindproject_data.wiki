@@ -1,9 +1,9 @@
-* Eindproject: Competitieherkomst van spelers op het wereldkampioenschap
+* Eindproject: Connecties tussen WK teams en Nationale competities van spelers op het WK 2014
 * Lucas Zuurveld (10220380)
 * Doel: Het inzichtelijk maken van de competitieherkomst van aan de WK 2014 deelnemende spelers
 
 ## Doelstelling
-Het doel van de visualisatie is om inzicht te verkrijgen in de competitieherkomst van de spelers die actief waren op het wereldkampioenschap voetbal 2014. Het is de bedoeling dat snel kan worden ingezien in welke competities er veel spelers spelen die op het WK 2014 actief waren en in welke juist weinig. Daarnaast moet het mogelijk zijn om snel te ontdekken hoe de spelers van een specifiek land over de verschillende competities verdeeld zijn en hoe spelers uit een specifieke competitie over de WK-landen zijn verdeeld.
+Het doel van de visualisatie is om inzicht te verkrijgen in de connecties tussen WK teams en Nationale competities van de spelers die actief waren op het wereldkampioenschap voetbal 2014. Het is de bedoeling dat snel kan worden ingezien in welke competities er veel spelers spelen die op het WK 2014 actief waren en in welke juist weinig. Daarnaast moet het mogelijk zijn om snel te ontdekken hoe de spelers van een specifiek land over de verschillende competities verdeeld zijn en hoe spelers uit een specifieke competitie over de WK-landen zijn verdeeld.
 
 ## Omschrijving visualisatie
 Bovenstaande doel kan worden bereikt door een interactieve visualisatie, waarbij links staafdiagrammen worden getoond van de WK-landen en rechts de staafdiagrammen met de competitielanden. De staven geven aan hoeveel spelers er voor het betreffende WK-land, of in het betreffende competitieland spelen. Als er op een bepaalde bar van een WK-land geklikt wordt, moeten de staafdiagrammen van de competitielanden zodanig worden aangepast dat alleen de spelers zijn opgenomen van het betreffende land waarop geklikt is. Daarnaast moeten de namen van de spelers worden getoond op het scherm. Het omgekeerde geldt als er op een bar van een competitieland wordt geklikt. In Figuur 1 volgt een voorbeeld hiervan. 
