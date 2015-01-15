@@ -9,7 +9,7 @@ Het doel van de visualisatie is om inzicht te verkrijgen in de connecties tussen
 Bovenstaande doel kan worden bereikt door een interactieve visualisatie, waarbij links staafdiagrammen worden getoond van de WK-landen en rechts de staafdiagrammen met de competitielanden. De staven geven aan hoeveel spelers er voor het betreffende WK-land, of in het betreffende competitieland spelen. Als er op een bepaalde bar van een WK-land geklikt wordt, moeten de staafdiagrammen van de competitielanden zodanig worden aangepast dat alleen de spelers zijn opgenomen van het betreffende land waarop geklikt is. Daarnaast moeten de namen van de spelers worden getoond op het scherm. Het omgekeerde geldt als er op een bar van een competitieland wordt geklikt. In Figuur 1 volgt een voorbeeld hiervan. 
 
 
-![](https://raw.githubusercontent.com/Zuurve01/Eindproject_data/master/Bestanden%20ten%20behoeve%20van%20verslag/schets%20visualisatie.png)
+![Figuur 1](https://raw.githubusercontent.com/Zuurve01/Eindproject_data/master/Images%20ten%20behoeve%20van%20verslag%20(zie%20Wiki's)/schets%20visualisatie.png)
 
 Figuur 1. Als er op het WK-land Nederland (NED) wordt geklikt, wordt duidelijk dat er van de 23-koppige WK-selectie er 6 spelers in Engelse competitie spelen (ENG), 3 in de Duitse (GER), 1 in de Italiaanse (ITA), 10 in de Nederlandse (NED), 2 in de Turkse (TUR) en 1 in de Oekraïense (UKR). 
 
@@ -43,4 +43,4 @@ De gescrapte data wordt vanuit een csv-bestand ingelezen in het bestand met de v
 
 ## Bijlage
 Guy Abel onderzoek: http://bl.ocks.org/NPashaP/9796212
-![](https://raw.githubusercontent.com/Zuurve01/Eindproject_data/master/Bestanden%20ten%20behoeve%20van%20verslag/voorbeeld.png)
+![Bijlage](https://raw.githubusercontent.com/Zuurve01/Eindproject_data/master/Images%20ten%20behoeve%20van%20verslag%20(zie%20Wiki's)/voorbeeld.png)
